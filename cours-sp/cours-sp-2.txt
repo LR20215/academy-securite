@@ -1,0 +1,306 @@
+# 🚒 COURS N°2 — L'organisation des secours en France
+
+---
+
+# 🎯 Objectifs du cours
+
+À la fin de ce cours, tu seras capable de :
+
+* Comprendre comment les secours sont organisés en France.
+* Connaître le rôle des différents acteurs.
+* Savoir ce qu'est un SDIS, un CIS, un CTA et un CODIS.
+* Comprendre le déroulement d'un appel d'urgence jusqu'à l'arrivée des secours.
+
+---
+
+# 1️⃣ Pourquoi une organisation ?
+
+Chaque jour, des milliers d'interventions sont réalisées partout en France.
+
+Pour que les secours arrivent rapidement et efficacement, une organisation nationale est mise en place.
+
+Chaque acteur possède une mission bien précise.
+
+Sans cette organisation, il serait impossible de gérer efficacement les appels d'urgence.
+
+---
+
+# 2️⃣ Le Ministère de l'Intérieur
+
+Les sapeurs-pompiers relèvent du Ministère de l'Intérieur pour leurs missions de sécurité civile.
+
+Celui-ci définit les grandes orientations nationales concernant :
+
+* la sécurité civile ;
+* la prévention des risques ;
+* les plans d'urgence ;
+* les formations nationales ;
+* les grands équipements.
+
+Le ministère travaille avec de nombreux partenaires afin de coordonner les secours sur l'ensemble du territoire.
+
+---
+
+# 3️⃣ La Direction Générale de la Sécurité Civile et de la Gestion des Crises (DGSCGC)
+
+La DGSCGC est chargée de préparer et coordonner la réponse de l'État face aux situations d'urgence.
+
+Elle participe notamment à :
+
+* l'organisation des secours ;
+* la gestion des catastrophes majeures ;
+* la préparation des plans d'urgence ;
+* le soutien aux services départementaux.
+
+Elle intervient également lors d'événements exceptionnels comme les grandes inondations ou les feux de forêt de grande ampleur.
+
+---
+
+# 4️⃣ Les SDIS
+
+## Que signifie SDIS ?
+
+**Service Départemental d'Incendie et de Secours.**
+
+Chaque département français possède généralement son propre SDIS.
+
+Le SDIS est chargé de :
+
+* gérer les centres de secours ;
+* recruter les personnels ;
+* organiser les formations ;
+* assurer l'entretien des véhicules et du matériel ;
+* coordonner les interventions dans le département.
+
+C'est lui qui emploie les sapeurs-pompiers professionnels et gère l'engagement des volontaires.
+
+---
+
+# 5️⃣ Les Centres d'Incendie et de Secours (CIS)
+
+Le CIS est la caserne dans laquelle travaillent les sapeurs-pompiers.
+
+Chaque centre possède :
+
+* des véhicules ;
+* du matériel ;
+* des locaux ;
+* des équipes de garde ou d'astreinte.
+
+Selon leur taille, certains centres réalisent plusieurs milliers d'interventions par an tandis que d'autres en effectuent seulement quelques centaines.
+
+---
+
+# 6️⃣ Le CTA
+
+## Centre de Traitement de l'Alerte
+
+Le CTA reçoit les appels passés au 18 ou au 112 lorsqu'ils sont orientés vers les sapeurs-pompiers.
+
+Les opérateurs recueillent les informations essentielles :
+
+* adresse ;
+* nature de l'urgence ;
+* nombre de victimes ;
+* dangers éventuels.
+
+Ils déterminent ensuite quels moyens doivent être engagés.
+
+---
+
+# 7️⃣ Le CODIS
+
+## Centre Opérationnel Départemental d'Incendie et de Secours
+
+Le CODIS supervise l'ensemble des interventions du département.
+
+Il assure notamment :
+
+* le suivi des opérations ;
+* l'envoi de renforts ;
+* la coordination entre plusieurs centres de secours ;
+* le lien avec les autres services (SAMU, forces de l'ordre, préfecture...).
+
+Lors d'un événement important, le CODIS joue un rôle essentiel dans la gestion des moyens.
+
+---
+
+# 8️⃣ Les appels d'urgence
+
+Les principaux numéros sont :
+
+**18** : Sapeurs-pompiers.
+
+**112** : Numéro d'urgence européen.
+
+**15** : SAMU.
+
+**17** : Police ou Gendarmerie.
+
+Le 112 peut être utilisé partout dans l'Union européenne.
+
+---
+
+# 9️⃣ Déroulement d'une intervention
+
+Une intervention suit généralement les étapes suivantes :
+
+1. Une personne appelle les secours.
+2. Le CTA reçoit l'appel.
+3. Les informations sont analysées.
+4. Les moyens adaptés sont engagés.
+5. Les équipes partent en intervention.
+6. Les secours arrivent sur les lieux.
+7. La situation est évaluée.
+8. Les actions nécessaires sont réalisées.
+9. Le compte rendu est transmis.
+10. Les équipes retournent au centre de secours.
+
+Chaque étape est importante pour assurer une réponse rapide et adaptée.
+
+---
+
+# 🔟 Les partenaires des sapeurs-pompiers
+
+Les pompiers travaillent régulièrement avec :
+
+* le SAMU ;
+* les ambulanciers ;
+* la Gendarmerie nationale ;
+* la Police nationale ;
+* les polices municipales ;
+* les associations agréées de sécurité civile ;
+* les services techniques ;
+* les collectivités locales.
+
+Une bonne coordination est essentielle lors des interventions.
+
+---
+
+# 1️⃣1️⃣ Les spécialisations
+
+Selon les besoins, certains personnels suivent des formations complémentaires.
+
+Par exemple :
+
+* secours en montagne ;
+* secours aquatique ;
+* feux de forêt ;
+* risques chimiques ;
+* risques technologiques ;
+* sauvetage-déblai ;
+* interventions en milieu périlleux.
+
+Toutes les casernes ne disposent pas des mêmes spécialités.
+
+---
+
+# 📌 À retenir
+
+✔ Chaque département dispose généralement d'un SDIS.
+
+✔ Les pompiers travaillent dans des Centres d'Incendie et de Secours (CIS).
+
+✔ Le CTA reçoit les appels d'urgence.
+
+✔ Le CODIS coordonne les opérations au niveau départemental.
+
+✔ Les pompiers travaillent en collaboration avec de nombreux autres services.
+
+✔ L'organisation des secours permet une réponse rapide et efficace.
+
+---
+
+# ❓ QCM
+
+**1. Que signifie SDIS ?**
+
+A. Service Départemental d'Incendie et de Secours
+
+B. Service de Défense Incendie et Sauvetage
+
+C. Service Départemental d'Intervention Spécialisée
+
+---
+
+**2. Quel est le rôle principal du CTA ?**
+
+A. Former les pompiers
+
+B. Recevoir les appels d'urgence et engager les moyens
+
+C. Réparer les véhicules
+
+---
+
+**3. Où travaillent les sapeurs-pompiers ?**
+
+A. Dans un CIS
+
+B. Dans une mairie
+
+C. Dans une préfecture
+
+---
+
+**4. Quel centre coordonne les interventions à l'échelle d'un département ?**
+
+A. CTA
+
+B. CODIS
+
+C. SAMU
+
+---
+
+**5. Quel numéro permet de joindre les sapeurs-pompiers en France ?**
+
+A. 15
+
+B. 17
+
+C. 18
+
+---
+
+**6. Quel est le numéro d'urgence européen ?**
+
+A. 118
+
+B. 112
+
+C. 911
+
+---
+
+**7. Les pompiers travaillent-ils avec la Gendarmerie et le SAMU ?**
+
+A. Oui
+
+B. Non
+
+---
+
+**8. Le SDIS est-il responsable de la gestion des centres de secours du département ?**
+
+A. Oui
+
+B. Non
+
+---
+
+**9. Toutes les casernes possèdent-elles les mêmes spécialités ?**
+
+A. Oui
+
+B. Non
+
+---
+
+**10. Pourquoi les secours sont-ils organisés de cette manière ?**
+
+A. Pour assurer une réponse rapide, coordonnée et adaptée aux situations d'urgence.
+
+B. Pour augmenter le nombre de véhicules.
+
+C. Pour limiter les interventions.

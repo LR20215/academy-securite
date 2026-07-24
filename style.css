@@ -1,0 +1,26 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.hero-home {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1605810230434-7631ac76ec81?w=1600') center/cover no-repeat;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    border-left: 5px solid #ffc107;
+    padding-left: 15px;
+}
+
+.placeholder {
+    background: #f1f1f1;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 5px solid #ffc107;
+    white-space: pre-line;
+    line-height: 1.8;
+}

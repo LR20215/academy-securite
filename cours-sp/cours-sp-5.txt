@@ -1,0 +1,319 @@
+# 🚒 COURS N°5 — Les équipements des Sapeurs-Pompiers
+
+---
+
+# 🎯 Objectifs du cours
+
+À la fin de ce cours, tu seras capable de :
+
+* Identifier les principaux équipements utilisés par les sapeurs-pompiers.
+* Comprendre leur utilité.
+* Connaître les règles de sécurité liées à leur utilisation.
+* Comprendre pourquoi l'équipement est indispensable lors d'une intervention.
+
+---
+
+# 1️⃣ Pourquoi porter un équipement de protection ?
+
+Chaque intervention expose les sapeurs-pompiers à des risques :
+
+* chaleur intense ;
+* fumées toxiques ;
+* flammes ;
+* objets coupants ;
+* effondrements ;
+* circulation routière ;
+* produits chimiques ;
+* risques biologiques.
+
+Les équipements de protection individuelle (EPI) sont conçus pour limiter ces risques. Ils réduisent les dangers, mais ne les éliminent pas totalement.
+
+---
+
+# 2️⃣ La tenue de feu
+
+La tenue de feu est portée lors des interventions présentant un risque thermique.
+
+Elle protège notamment contre :
+
+* la chaleur ;
+* les flammes ;
+* certaines projections.
+
+Elle est fabriquée avec des matériaux résistants aux hautes températures.
+
+Une tenue endommagée doit être signalée et remplacée.
+
+*(Ajoute ici une photo de la tenue de feu.)*
+
+---
+
+# 3️⃣ Le casque
+
+Le casque protège principalement :
+
+* la tête ;
+* le visage (selon les équipements) ;
+* contre les chocs ;
+* contre certaines projections.
+
+Il est obligatoire sur les interventions où un risque est identifié.
+
+Le casque ne doit jamais être modifié par son utilisateur.
+
+*(Ajoute ici une photo du casque F1.)*
+
+---
+
+# 4️⃣ Les gants
+
+Il existe plusieurs types de gants selon les missions.
+
+Par exemple :
+
+🧤 Gants incendie.
+
+🧤 Gants de secours à personnes.
+
+🧤 Gants de désincarcération.
+
+🧤 Gants techniques.
+
+Chaque modèle répond à un besoin particulier.
+
+---
+
+# 5️⃣ Les bottes
+
+Les bottes protègent :
+
+* les pieds ;
+* les chevilles ;
+* contre la chaleur ;
+* contre certains objets coupants.
+
+Elles offrent également une bonne adhérence sur différents types de sols.
+
+---
+
+# 6️⃣ L'ARI
+
+## Appareil Respiratoire Isolant
+
+L'ARI est l'un des équipements les plus importants.
+
+Il permet au sapeur-pompier de respirer dans des environnements où l'air est dangereux.
+
+Par exemple :
+
+* fumées d'incendie ;
+* manque d'oxygène ;
+* gaz toxiques.
+
+L'ARI fonctionne grâce à une bouteille d'air comprimé portée sur le dos.
+
+⚠️ L'utilisation d'un ARI nécessite une formation spécifique.
+
+*(Ajoute ici une photo d'un ARI.)*
+
+---
+
+# 7️⃣ La lampe
+
+Chaque équipier dispose généralement d'une lampe.
+
+Elle permet :
+
+* d'éclairer les zones sombres ;
+* de progresser en sécurité ;
+* de faciliter les recherches.
+
+---
+
+# 8️⃣ La radio
+
+La radio permet de communiquer avec :
+
+* le chef d'agrès ;
+* les autres équipes ;
+* le CTA/CODIS selon les situations.
+
+Une bonne communication est essentielle lors des interventions.
+
+Les échanges doivent être clairs, courts et précis.
+
+---
+
+# 9️⃣ Les lances incendie
+
+Les lances permettent de projeter l'eau sur un incendie.
+
+Selon les situations, plusieurs types de lances peuvent être utilisés.
+
+Le choix dépend notamment :
+
+* du type de feu ;
+* de la puissance recherchée ;
+* des moyens disponibles.
+
+La manipulation des lances fait partie des apprentissages essentiels.
+
+---
+
+# 🔟 Les tuyaux
+
+Les tuyaux servent à transporter l'eau depuis le véhicule ou un point d'eau jusqu'à la lance.
+
+Ils existent en plusieurs diamètres.
+
+Ils doivent être :
+
+* correctement établis ;
+* entretenus ;
+* vérifiés régulièrement.
+
+---
+
+# 1️⃣1️⃣ Les outils de secours
+
+Selon les véhicules, les sapeurs-pompiers disposent notamment de :
+
+* haches ;
+* pinces ;
+* leviers ;
+* tronçonneuses ;
+* ventilateurs ;
+* extincteurs ;
+* cordages ;
+* matériel de balisage.
+
+Chaque outil possède une fonction spécifique.
+
+---
+
+# 1️⃣2️⃣ Vérification du matériel
+
+Avant chaque départ en intervention, le matériel est contrôlé.
+
+Après l'intervention, il est :
+
+* nettoyé ;
+* vérifié ;
+* reconditionné ;
+* remplacé si nécessaire.
+
+Cette étape garantit que tout sera opérationnel pour la prochaine mission.
+
+---
+
+# 📌 À retenir
+
+✔ Les EPI protègent les sapeurs-pompiers contre de nombreux risques.
+
+✔ L'ARI permet de respirer dans une atmosphère dangereuse.
+
+✔ Le casque protège la tête et le visage.
+
+✔ Les radios assurent la communication entre les équipes.
+
+✔ Le matériel doit être contrôlé avant et après chaque intervention.
+
+✔ Une bonne utilisation du matériel contribue directement à la sécurité des intervenants.
+
+---
+
+# ❓ QCM
+
+**1. Que signifie ARI ?**
+
+A. Appareil Respiratoire Isolant
+
+B. Assistance Respiratoire Incendie
+
+C. Appareil Radio Incendie
+
+---
+
+**2. Quel est le rôle principal du casque ?**
+
+A. Décorer la tenue.
+
+B. Protéger la tête contre les chocs et certains risques.
+
+C. Servir de lampe.
+
+---
+
+**3. Les fumées d'incendie peuvent-elles être dangereuses ?**
+
+A. Oui.
+
+B. Non.
+
+---
+
+**4. Pourquoi utilise-t-on un ARI ?**
+
+A. Pour respirer dans une atmosphère dangereuse.
+
+B. Pour transporter de l'eau.
+
+C. Pour communiquer.
+
+---
+
+**5. À quoi sert une radio ?**
+
+A. Écouter de la musique.
+
+B. Communiquer pendant les interventions.
+
+C. Contrôler les véhicules.
+
+---
+
+**6. Les gants sont-ils tous identiques ?**
+
+A. Oui.
+
+B. Non, ils sont adaptés aux différentes missions.
+
+---
+
+**7. Les bottes protègent principalement :**
+
+A. Les mains.
+
+B. Les pieds et les chevilles.
+
+C. Les épaules.
+
+---
+
+**8. Quand le matériel doit-il être vérifié ?**
+
+A. Avant et après les interventions.
+
+B. Une fois par an uniquement.
+
+C. Jamais.
+
+---
+
+**9. Les lances servent principalement à :**
+
+A. Projeter de l'eau sur un incendie.
+
+B. Couper les véhicules.
+
+C. Éclairer les bâtiments.
+
+---
+
+**10. Les EPI permettent de :**
+
+A. Supprimer tous les risques.
+
+B. Réduire les risques sans les faire disparaître totalement.
+
+C. Remplacer les règles de sécurité.

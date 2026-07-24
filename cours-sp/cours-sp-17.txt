@@ -1,0 +1,334 @@
+# 🚒 COURS N°17 — Le FPT (Fourgon Pompe-Tonne)
+
+---
+
+# 🎯 Objectifs du cours
+
+À la fin de ce cours, tu seras capable de :
+
+* Comprendre le rôle du FPT.
+* Identifier les principaux équipements présents à bord.
+* Découvrir les différents matériels utilisés lors des interventions incendie.
+* Comprendre pourquoi le FPT est un véhicule indispensable.
+
+> **⚠️ Important :** L'équipement d'un FPT peut varier selon les SDIS, les fabricants et les besoins opérationnels. Ce cours présente les principaux matériels généralement présents.
+
+---
+
+# 1️⃣ Qu'est-ce qu'un FPT ?
+
+Le **FPT (Fourgon Pompe-Tonne)** est le principal véhicule utilisé pour lutter contre les incendies.
+
+C'est l'un des engins les plus emblématiques des sapeurs-pompiers.
+
+Il est conçu pour :
+
+* lutter contre les incendies ;
+* assurer les premiers sauvetages ;
+* alimenter les lances en eau ;
+* transporter le matériel incendie.
+
+Le FPT peut également être engagé sur certaines opérations diverses selon les besoins.
+
+---
+
+# 2️⃣ La composition générale du FPT
+
+Le véhicule est organisé en plusieurs parties :
+
+* la cabine de l'équipage ;
+* les coffres latéraux ;
+* les coffres arrière ;
+* la pompe ;
+* la tonne à eau.
+
+Chaque compartiment possède une organisation précise afin que le matériel soit retrouvé rapidement.
+
+---
+
+# 3️⃣ La tonne à eau
+
+La **tonne** est la réserve d'eau intégrée au véhicule.
+
+Sa capacité varie selon les modèles.
+
+Elle permet au FPT de commencer rapidement l'attaque d'un incendie, avant d'être alimenté si nécessaire par un autre point d'eau.
+
+---
+
+# 4️⃣ La pompe incendie
+
+La pompe est l'un des éléments les plus importants du FPT.
+
+Elle permet notamment :
+
+* d'aspirer l'eau ;
+* de mettre l'eau sous pression ;
+* d'alimenter les lances.
+
+Son utilisation demande une formation spécifique.
+
+---
+
+# 5️⃣ Les tuyaux
+
+Le FPT transporte différents types de tuyaux.
+
+Ils permettent d'acheminer l'eau entre :
+
+* le véhicule ;
+* un point d'eau ;
+* les lances.
+
+Ils existent en plusieurs diamètres et longueurs selon leur utilisation.
+
+Après chaque intervention, ils sont vérifiés, nettoyés et reconditionnés.
+
+---
+
+# 6️⃣ Les lances incendie
+
+Les lances permettent de diriger l'eau vers le foyer.
+
+Selon les situations, elles peuvent être réglées afin d'obtenir différents types de jets.
+
+Le choix de la lance dépend :
+
+* du type d'incendie ;
+* des risques présents ;
+* des objectifs de l'intervention.
+
+---
+
+# 7️⃣ Les raccords
+
+Les tuyaux sont reliés grâce à différents raccords.
+
+Ils permettent :
+
+* d'assembler les lignes d'eau ;
+* de raccorder plusieurs équipements ;
+* de garantir une bonne étanchéité.
+
+Leur bon état est indispensable.
+
+---
+
+# 8️⃣ Les divisions et accessoires hydrauliques
+
+Le FPT transporte également des accessoires permettant de répartir ou d'adapter les lignes d'eau.
+
+Ils facilitent l'organisation des moyens hydrauliques sur les interventions.
+
+---
+
+# 9️⃣ Les échelles
+
+Le FPT possède généralement plusieurs types d'échelles.
+
+Elles peuvent être utilisées notamment pour :
+
+* accéder à une fenêtre ;
+* réaliser un sauvetage ;
+* atteindre une toiture ;
+* effectuer une reconnaissance.
+
+Chaque modèle possède ses caractéristiques.
+
+---
+
+# 🔟 Les appareils respiratoires isolants (ARI)
+
+Les fumées d'incendie peuvent être très dangereuses.
+
+Les **ARI** permettent aux sapeurs-pompiers d'évoluer dans une atmosphère où l'air n'est pas respirable.
+
+Ils sont composés notamment :
+
+* d'une bouteille d'air comprimé ;
+* d'un masque ;
+* d'un harnais.
+
+Leur utilisation nécessite une formation spécifique.
+
+---
+
+# 1️⃣1️⃣ Les extincteurs
+
+Le FPT embarque plusieurs extincteurs adaptés à différents types de situations.
+
+Ils peuvent être utilisés lors de petites interventions ou en complément des autres moyens.
+
+Le choix de l'extincteur dépend de la nature du feu.
+
+---
+
+# 1️⃣2️⃣ Le matériel de balisage
+
+Pour sécuriser une intervention, le FPT transporte du matériel tel que :
+
+* cônes de signalisation ;
+* rubalise ;
+* lampes ;
+* dispositifs lumineux.
+
+Le balisage protège les intervenants et les usagers.
+
+---
+
+# 1️⃣3️⃣ Le matériel de sauvetage
+
+Le FPT peut également transporter :
+
+* cordages ;
+* outils de dégagement ;
+* matériel de calage ;
+* couvertures anti-feu ;
+* matériel de première intervention.
+
+Le contenu exact dépend du véhicule et du SDIS.
+
+---
+
+# 1️⃣4️⃣ Les contrôles quotidiens
+
+Avant toute prise de garde, l'équipage vérifie notamment :
+
+* le niveau d'eau de la tonne ;
+* le fonctionnement de la pompe ;
+* les tuyaux ;
+* les lances ;
+* les ARI ;
+* les extincteurs ;
+* les éclairages ;
+* le carburant.
+
+Ces vérifications garantissent que le véhicule est prêt à intervenir.
+
+---
+
+# 1️⃣5️⃣ L'entretien
+
+Après chaque intervention :
+
+* le matériel est nettoyé ;
+* les tuyaux sont reconditionnés ;
+* les ARI sont contrôlés ;
+* les équipements consommés sont remplacés ;
+* le véhicule est remis en état opérationnel.
+
+Un FPT doit toujours être prêt à repartir immédiatement.
+
+---
+
+# 📌 À retenir
+
+✔ Le FPT est le principal véhicule de lutte contre les incendies.
+
+✔ Il possède une tonne à eau et une pompe.
+
+✔ Les tuyaux et les lances permettent d'acheminer et de projeter l'eau.
+
+✔ Les ARI protègent les intervenants dans les atmosphères dangereuses.
+
+✔ Les contrôles quotidiens sont indispensables.
+
+✔ Un matériel bien entretenu contribue à la sécurité et à l'efficacité des interventions.
+
+---
+
+# ❓ QCM
+
+**1. Que signifie FPT ?**
+
+A. Fourgon Pompe-Tonne.
+
+B. Fourgon de Protection Technique.
+
+C. Fourgon Polyvalent de Transport.
+
+---
+
+**2. Quelle est la mission principale du FPT ?**
+
+A. La lutte contre les incendies.
+
+B. Le secours à personne.
+
+C. Les missions administratives.
+
+---
+
+**3. À quoi sert la tonne à eau ?**
+
+A. À stocker une réserve d'eau.
+
+B. À transporter les victimes.
+
+C. À ranger les tuyaux.
+
+---
+
+**4. Quel élément permet de mettre l'eau sous pression ?**
+
+A. La pompe.
+
+B. La cabine.
+
+C. Le gyrophare.
+
+---
+
+**5. Les ARI permettent principalement :**
+
+A. De respirer dans une atmosphère dangereuse.
+
+B. De communiquer à la radio.
+
+C. De conduire le véhicule.
+
+---
+
+**6. Les tuyaux servent à :**
+
+A. Acheminer l'eau.
+
+B. Ranger le matériel.
+
+C. Recharger les batteries.
+
+---
+
+**7. Les contrôles quotidiens sont-ils obligatoires dans l'organisation du service ?**
+
+A. Oui.
+
+B. Non.
+
+---
+
+**8. Les lances permettent de :**
+
+A. Diriger l'eau vers le foyer.
+
+B. Couper les arbres.
+
+C. Soulever les véhicules.
+
+---
+
+**9. Pourquoi entretient-on le matériel après chaque intervention ?**
+
+A. Pour garantir sa disponibilité et sa sécurité d'utilisation.
+
+B. Pour améliorer son apparence.
+
+C. Pour gagner de la place.
+
+---
+
+**10. Le contenu exact d'un FPT est-il identique dans tous les SDIS ?**
+
+A. Oui.
+
+B. Non, il peut varier selon les services et les équipements.

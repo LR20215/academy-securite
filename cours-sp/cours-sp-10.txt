@@ -1,0 +1,283 @@
+# 🚒 COURS N°10 — Les Transmissions et les Communications
+
+---
+
+# 🎯 Objectifs du cours
+
+À la fin de ce cours, tu seras capable de :
+
+* Comprendre l'importance des transmissions.
+* Connaître les différents moyens de communication utilisés par les sapeurs-pompiers.
+* Comprendre les règles de base des communications radio.
+* Savoir pourquoi une communication claire est essentielle lors d'une intervention.
+
+> **⚠️ Important :** Les procédures radio et les réseaux utilisés peuvent varier selon les SDIS. Ce cours présente les principes généraux.
+
+---
+
+# 1️⃣ Qu'est-ce qu'une transmission ?
+
+Une transmission est l'échange d'informations entre plusieurs personnes grâce à un moyen de communication.
+
+Chez les sapeurs-pompiers, les transmissions permettent de :
+
+* demander des renforts ;
+* transmettre un bilan ;
+* signaler un danger ;
+* recevoir des consignes ;
+* informer de l'évolution d'une intervention.
+
+Une mauvaise communication peut entraîner des erreurs importantes.
+
+---
+
+# 2️⃣ Les moyens de communication
+
+Les sapeurs-pompiers utilisent différents moyens de communication selon les situations.
+
+Les principaux sont :
+
+* les radios portatives ;
+* les radios embarquées dans les véhicules ;
+* les téléphones professionnels ;
+* les systèmes informatiques embarqués.
+
+Chaque moyen possède ses avantages.
+
+---
+
+# 3️⃣ Pourquoi la radio est-elle indispensable ?
+
+La radio permet de communiquer même lorsque :
+
+* plusieurs équipes sont réparties sur une grande zone ;
+* le téléphone est inutilisable ;
+* une intervention est complexe ;
+* des renforts sont nécessaires rapidement.
+
+Elle constitue l'un des outils les plus importants pendant une intervention.
+
+---
+
+# 4️⃣ Les règles d'une bonne communication radio
+
+Une communication radio doit être :
+
+✅ Courte.
+
+✅ Claire.
+
+✅ Précise.
+
+✅ Compréhensible.
+
+Il faut éviter :
+
+* de parler trop vite ;
+* de couper la parole ;
+* d'utiliser des informations inutiles ;
+* de monopoliser le réseau.
+
+---
+
+# 5️⃣ Les informations importantes
+
+Lors d'une transmission, certaines informations sont essentielles.
+
+Par exemple :
+
+* l'identification de l'équipe ;
+* le lieu de l'intervention ;
+* la situation rencontrée ;
+* les besoins éventuels ;
+* les risques observés.
+
+Toutes les informations doivent être exactes.
+
+---
+
+# 6️⃣ Les indicatifs
+
+Chaque centre de secours, véhicule ou équipe possède un indicatif radio permettant son identification.
+
+Grâce à ces indicatifs, le CTA et le CODIS savent immédiatement quel véhicule communique.
+
+Les indicatifs varient selon les SDIS.
+
+---
+
+# 7️⃣ Les bilans
+
+Lors d'une intervention, un bilan permet de transmettre les informations utiles concernant la situation rencontrée.
+
+Il peut concerner :
+
+* une victime ;
+* un incendie ;
+* un accident ;
+* un risque particulier.
+
+Le bilan aide les autorités compétentes à prendre les décisions adaptées.
+
+---
+
+# 8️⃣ La discipline radio
+
+Pendant une intervention importante, plusieurs équipes peuvent communiquer en même temps.
+
+Il est donc indispensable de :
+
+* respecter son tour de parole ;
+* écouter avant d'émettre ;
+* ne transmettre que les informations utiles ;
+* rester calme.
+
+La discipline radio permet d'éviter les confusions.
+
+---
+
+# 9️⃣ Les communications avec les autres services
+
+Les sapeurs-pompiers peuvent être amenés à communiquer avec :
+
+* le CTA ;
+* le CODIS ;
+* le SAMU ;
+* la Police nationale ;
+* la Gendarmerie nationale ;
+* d'autres services de secours.
+
+Une bonne coordination facilite la gestion des interventions.
+
+---
+
+# 🔟 Les pannes de communication
+
+Il peut arriver qu'un moyen de communication soit indisponible.
+
+Dans ce cas, des solutions alternatives existent selon les procédures prévues par chaque service.
+
+Les équipes doivent toujours être capables de poursuivre leur mission en sécurité.
+
+---
+
+# 1️⃣1️⃣ Les erreurs à éviter
+
+Il ne faut jamais :
+
+* transmettre une information non vérifiée ;
+* parler inutilement sur le réseau ;
+* utiliser un langage irrespectueux ;
+* communiquer des informations confidentielles à des personnes non autorisées.
+
+Les communications sont un élément essentiel de la sécurité opérationnelle.
+
+---
+
+# 📌 À retenir
+
+✔ Les transmissions permettent de coordonner les secours.
+
+✔ La radio est un outil indispensable lors des interventions.
+
+✔ Une communication doit être claire, courte et précise.
+
+✔ Les indicatifs permettent d'identifier les équipes.
+
+✔ La discipline radio est essentielle.
+
+✔ Les informations transmises doivent toujours être exactes.
+
+---
+
+# ❓ QCM
+
+**1. À quoi servent principalement les transmissions ?**
+
+A. À coordonner les secours.
+
+B. À remplacer les interventions.
+
+C. À gérer les véhicules.
+
+---
+
+**2. Quel est le principal moyen de communication des sapeurs-pompiers sur intervention ?**
+
+A. La radio.
+
+B. Le courrier.
+
+C. Les réseaux sociaux.
+
+---
+
+**3. Une communication radio doit être :**
+
+A. Longue et détaillée.
+
+B. Courte, claire et précise.
+
+C. Rapide sans préparation.
+
+---
+
+**4. À quoi servent les indicatifs radio ?**
+
+A. À identifier les équipes et les véhicules.
+
+B. À connaître l'ancienneté des pompiers.
+
+C. À classer les véhicules.
+
+---
+
+**5. Peut-on transmettre une information non vérifiée ?**
+
+A. Oui.
+
+B. Non.
+
+---
+
+**6. Pourquoi la discipline radio est-elle importante ?**
+
+A. Pour éviter les confusions et faciliter la coordination.
+
+B. Pour parler plus longtemps.
+
+C. Pour remplacer le téléphone.
+
+---
+
+**7. Les sapeurs-pompiers peuvent-ils communiquer avec le SAMU et les forces de l'ordre ?**
+
+A. Oui.
+
+B. Non.
+
+---
+
+**8. Les indicatifs sont-ils identiques dans tous les SDIS ?**
+
+A. Oui.
+
+B. Non.
+
+---
+
+**9. Que faut-il faire avant de parler à la radio ?**
+
+A. Écouter si le réseau est disponible.
+
+B. Parler immédiatement.
+
+C. Attendre plusieurs minutes.
+
+---
+
+**10. Les transmissions contribuent-elles directement à la sécurité des interventions ?**
+
+A. Oui.
+
+B. Non.

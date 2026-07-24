@@ -1,0 +1,354 @@
+# 🚒 COURS N°4 — Les véhicules des Sapeurs-Pompiers
+
+---
+
+# 🎯 Objectifs du cours
+
+À la fin de ce cours, tu seras capable de :
+
+* Identifier les principaux véhicules des sapeurs-pompiers.
+* Comprendre leur rôle.
+* Savoir dans quelles situations ils sont engagés.
+* Reconnaître les sigles les plus courants.
+
+---
+
+# 1️⃣ Pourquoi existe-t-il autant de véhicules ?
+
+Les sapeurs-pompiers interviennent dans des situations très différentes.
+
+Un simple malaise, un accident de la route, un feu d'habitation ou une inondation ne nécessitent pas les mêmes moyens.
+
+Chaque véhicule est donc conçu pour remplir une mission précise.
+
+---
+
+# 2️⃣ Le VSAV
+
+## 🚑 Véhicule de Secours et d'Assistance aux Victimes
+
+Le VSAV est le véhicule qui réalise le plus grand nombre d'interventions.
+
+Il est principalement utilisé pour :
+
+* les malaises ;
+* les blessures ;
+* les accidents ;
+* les chutes ;
+* les détresses vitales ;
+* les transports vers les établissements de santé lorsque cela relève des missions des sapeurs-pompiers.
+
+À son bord se trouvent généralement trois sapeurs-pompiers formés au secours d'urgence aux personnes.
+
+### Équipement
+
+Le VSAV contient notamment :
+
+* défibrillateur ;
+* oxygène ;
+* brancard ;
+* matériel d'immobilisation ;
+* matériel de premiers secours ;
+* matériel de surveillance.
+
+*(Ajoute ici une photo du VSAV.)*
+
+---
+
+# 3️⃣ Le FPT
+
+## 🔥 Fourgon Pompe-Tonne
+
+Le FPT est le principal véhicule utilisé pour combattre les incendies urbains.
+
+Il transporte :
+
+* une importante réserve d'eau ;
+* une pompe ;
+* des tuyaux ;
+* des lances ;
+* des échelles ;
+* des appareils respiratoires isolants (ARI) ;
+* de nombreux outils.
+
+Le FPT intervient notamment sur :
+
+* les feux d'habitation ;
+* les feux de véhicules ;
+* les feux industriels ;
+* certains secours techniques.
+
+*(Ajoute ici une photo du FPT.)*
+
+---
+
+# 4️⃣ Le CCF
+
+## 🌲 Camion-Citerne Feux de Forêt
+
+Le CCF est spécialement conçu pour lutter contre les incendies de végétation.
+
+Ses caractéristiques :
+
+* grande réserve d'eau ;
+* transmission adaptée aux terrains difficiles ;
+* cabine renforcée pour protéger l'équipage.
+
+Il est très présent dans les départements exposés aux feux de forêt.
+
+*(Ajoute ici une photo du CCF.)*
+
+---
+
+# 5️⃣ Le CCR
+
+## 🚒 Camion-Citerne Rural
+
+Le CCR est un véhicule polyvalent.
+
+Il peut intervenir :
+
+* sur les incendies ruraux ;
+* sur les feux de bâtiments ;
+* sur certaines opérations diverses.
+
+Il est particulièrement adapté aux secteurs où les risques sont variés.
+
+*(Ajoute ici une photo du CCR.)*
+
+---
+
+# 6️⃣ Le VSR
+
+## 🚗 Véhicule de Secours Routier
+
+Le VSR est engagé lors des accidents de la circulation.
+
+Il transporte du matériel permettant de :
+
+* découper un véhicule ;
+* écarter des éléments métalliques ;
+* stabiliser les véhicules accidentés ;
+* dégager des victimes coincées.
+
+Ces opérations demandent une formation spécifique.
+
+*(Ajoute ici une photo du VSR.)*
+
+---
+
+# 7️⃣ L'EPA
+
+## 🪜 Échelle Pivotante Automatique
+
+L'EPA permet d'atteindre des hauteurs importantes.
+
+Elle est utilisée pour :
+
+* sauver des personnes ;
+* accéder aux étages élevés ;
+* effectuer certains travaux en hauteur.
+
+Sa hauteur maximale varie selon le modèle.
+
+*(Ajoute ici une photo d'une EPA.)*
+
+---
+
+# 8️⃣ Le VTU
+
+## 🧰 Véhicule Tout Usage
+
+Le VTU est utilisé pour de nombreuses missions.
+
+Par exemple :
+
+* bâchage de toitures ;
+* épuisement d'eau ;
+* reconnaissance ;
+* interventions diverses.
+
+Il transporte de nombreux outils adaptés aux opérations techniques.
+
+*(Ajoute ici une photo du VTU.)*
+
+---
+
+# 9️⃣ La VL
+
+## 🚘 Véhicule Léger
+
+La VL est utilisée pour :
+
+* les déplacements ;
+* les reconnaissances ;
+* les missions de commandement ;
+* certaines interventions spécifiques.
+
+Elle est généralement conduite par un officier ou un chef d'agrès selon les besoins.
+
+*(Ajoute ici une photo d'une VL.)*
+
+---
+
+# 🔟 Le BEA
+
+## 🚒 Bras Élévateur Articulé
+
+Le BEA remplit un rôle similaire à celui de l'EPA.
+
+Grâce à son bras articulé, il peut accéder à certaines zones difficiles d'accès.
+
+Il est utilisé notamment :
+
+* pour les sauvetages ;
+* pour les interventions techniques ;
+* pour certains incendies.
+
+*(Ajoute ici une photo du BEA.)*
+
+---
+
+# 1️⃣1️⃣ D'autres véhicules
+
+Selon les SDIS, il existe également :
+
+* VLCG (Véhicule Léger de Commandement) ;
+* VPL (Véhicule Porte-Lance) ;
+* CCGC (Camion-Citerne Grande Capacité) ;
+* VPSP (selon les associations agréées de sécurité civile, et non les SDIS) ;
+* Véhicules logistiques ;
+* Véhicules de décontamination ;
+* Véhicules spécialisés.
+
+Les appellations peuvent varier selon les départements.
+
+---
+
+# 1️⃣2️⃣ L'entretien des véhicules
+
+Les véhicules doivent toujours être prêts à intervenir.
+
+Après chaque mission, les équipes vérifient notamment :
+
+* le niveau de carburant ;
+* le matériel embarqué ;
+* le bon fonctionnement des équipements ;
+* la propreté du véhicule ;
+* les éventuelles réparations à effectuer.
+
+Un véhicule mal entretenu peut compromettre une intervention.
+
+---
+
+# 📌 À retenir
+
+✔ Chaque véhicule possède une mission précise.
+
+✔ Le VSAV est principalement destiné au secours aux personnes.
+
+✔ Le FPT est le véhicule de référence pour les incendies urbains.
+
+✔ Le CCF intervient principalement sur les feux de forêt.
+
+✔ Le VSR est utilisé lors des accidents de la route.
+
+✔ Les véhicules sont vérifiés régulièrement afin de garantir leur disponibilité.
+
+---
+
+# ❓ QCM
+
+**1. Que signifie VSAV ?**
+
+A. Véhicule de Secours et d'Assistance aux Victimes
+
+B. Véhicule de Surveillance et d'Appui
+
+C. Véhicule Sanitaire d'Assistance Volontaire
+
+---
+
+**2. Quel véhicule est principalement utilisé pour lutter contre les incendies urbains ?**
+
+A. FPT
+
+B. VSAV
+
+C. VL
+
+---
+
+**3. Le CCF est principalement destiné :**
+
+A. Aux feux de forêt
+
+B. Aux secours à personnes
+
+C. Aux accidents de la route
+
+---
+
+**4. Quel véhicule est engagé lors d'un accident avec une personne coincée dans un véhicule ?**
+
+A. VSR
+
+B. VTU
+
+C. VL
+
+---
+
+**5. L'EPA sert principalement à :**
+
+A. Transporter de l'eau
+
+B. Accéder à des hauteurs importantes
+
+C. Transporter des victimes
+
+---
+
+**6. Quel véhicule réalise le plus d'interventions en France ?**
+
+A. VSAV
+
+B. CCF
+
+C. VSR
+
+---
+
+**7. Le VTU est un véhicule :**
+
+A. Polyvalent destiné aux opérations diverses
+
+B. Exclusivement réservé aux incendies
+
+C. Utilisé uniquement par les officiers
+
+---
+
+**8. Les véhicules sont-ils contrôlés après les interventions ?**
+
+A. Oui
+
+B. Non
+
+---
+
+**9. Le FPT transporte-t-il des appareils respiratoires isolants (ARI) ?**
+
+A. Oui
+
+B. Non
+
+---
+
+**10. Pourquoi les véhicules sont-ils spécialisés ?**
+
+A. Pour répondre efficacement à des missions différentes.
+
+B. Pour avoir plus de couleurs.
+
+C. Pour distinguer les casernes.

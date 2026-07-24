@@ -1,0 +1,298 @@
+# 🚒 COURS N°9 — Les risques particuliers (NRBC, électriques et technologiques)
+
+---
+
+# 🎯 Objectifs du cours
+
+À la fin de ce cours, tu seras capable de :
+
+* Comprendre ce qu'est un risque particulier.
+* Identifier les principaux types de risques rencontrés.
+* Connaître les dangers associés.
+* Comprendre le rôle des équipes spécialisées.
+
+> **⚠️ Important :** Ce cours présente les différents risques rencontrés par les sapeurs-pompiers. Les procédures d'intervention sur ces risques sont enseignées uniquement lors des formations officielles.
+
+---
+
+# 1️⃣ Qu'est-ce qu'un risque particulier ?
+
+Un risque particulier est une situation présentant un danger supérieur à une intervention classique.
+
+Ces interventions nécessitent souvent :
+
+* des équipements spécifiques ;
+* des véhicules spécialisés ;
+* des équipes formées ;
+* une coordination importante entre plusieurs services.
+
+Ces risques sont relativement rares mais peuvent avoir des conséquences très importantes.
+
+---
+
+# 2️⃣ Le risque chimique (RCH)
+
+Le risque chimique concerne la présence ou la fuite de substances dangereuses.
+
+Exemples :
+
+* acides ;
+* solvants ;
+* carburants ;
+* produits industriels ;
+* pesticides.
+
+Les dangers peuvent être :
+
+* intoxication ;
+* brûlures ;
+* pollution ;
+* incendie ;
+* explosion.
+
+Les équipes spécialisées disposent d'équipements adaptés pour intervenir en sécurité.
+
+---
+
+# 3️⃣ Le risque biologique (RBI)
+
+Le risque biologique concerne les agents biologiques pouvant présenter un danger pour l'homme.
+
+Exemples :
+
+* certains virus ;
+* certaines bactéries ;
+* certains champignons.
+
+Les interventions peuvent concerner :
+
+* des contaminations ;
+* des situations sanitaires particulières ;
+* des événements exceptionnels.
+
+Les intervenants utilisent des équipements de protection adaptés à la situation.
+
+---
+
+# 4️⃣ Le risque radiologique (RAD)
+
+Le risque radiologique concerne la présence de rayonnements provenant de certaines sources radioactives.
+
+Ces situations peuvent se rencontrer notamment :
+
+* dans certains établissements médicaux ;
+* dans des laboratoires ;
+* lors d'accidents impliquant des sources radioactives.
+
+Les interventions sont réalisées par des personnels spécialement formés.
+
+---
+
+# 5️⃣ Le risque nucléaire (NUC)
+
+Le risque nucléaire est lié aux installations nucléaires ou à des événements impliquant des matières nucléaires.
+
+En France, des plans spécifiques existent pour faire face à ce type d'événement.
+
+Les sapeurs-pompiers travaillent alors avec de nombreux autres services spécialisés.
+
+---
+
+# 6️⃣ Le risque électrique
+
+L'électricité représente un danger permanent.
+
+Les principaux risques sont :
+
+* électrocution ;
+* brûlures ;
+* incendie.
+
+Les sapeurs-pompiers appliquent des procédures strictes et travaillent en lien avec les gestionnaires des réseaux électriques lorsque cela est nécessaire.
+
+---
+
+# 7️⃣ Le risque technologique
+
+Les risques technologiques concernent notamment :
+
+* les usines ;
+* les sites industriels ;
+* les entrepôts ;
+* les installations classées.
+
+Ces événements peuvent entraîner :
+
+* incendies ;
+* explosions ;
+* fuites de produits dangereux ;
+* pollution.
+
+---
+
+# 8️⃣ Les équipes spécialisées
+
+Tous les sapeurs-pompiers connaissent les bases liées aux risques particuliers.
+
+Cependant, certaines interventions nécessitent l'engagement d'équipes spécialisées ayant reçu des formations complémentaires.
+
+Ces équipes disposent :
+
+* de matériels spécifiques ;
+* de véhicules spécialisés ;
+* d'équipements de protection renforcés.
+
+---
+
+# 9️⃣ La sécurité
+
+Face à un risque particulier, la sécurité est encore plus importante.
+
+Avant toute intervention, les équipes évaluent notamment :
+
+* les dangers présents ;
+* les risques pour la population ;
+* les risques pour les intervenants ;
+* les moyens nécessaires.
+
+Aucune intervention ne doit être improvisée.
+
+---
+
+# 🔟 La coordination
+
+Lors d'un risque majeur, plusieurs services peuvent être mobilisés.
+
+Par exemple :
+
+* les sapeurs-pompiers ;
+* le SAMU ;
+* la Police nationale ;
+* la Gendarmerie nationale ;
+* les autorités préfectorales ;
+* les exploitants concernés.
+
+Une bonne coordination est indispensable.
+
+---
+
+# 1️⃣1️⃣ Les équipements
+
+Selon le type de risque, les intervenants peuvent utiliser :
+
+* des tenues de protection spécifiques ;
+* des appareils respiratoires isolants (ARI) ;
+* des appareils de détection ;
+* des moyens de décontamination.
+
+Le choix du matériel dépend toujours de la situation rencontrée.
+
+---
+
+# 📌 À retenir
+
+✔ Les risques particuliers nécessitent souvent des équipes spécialisées.
+
+✔ Les principaux risques sont chimiques, biologiques, radiologiques, nucléaires, électriques et technologiques.
+
+✔ Les équipements utilisés sont adaptés à chaque situation.
+
+✔ Les interventions sont soigneusement préparées.
+
+✔ La sécurité reste la priorité absolue.
+
+✔ La coordination entre les différents services est essentielle.
+
+---
+
+# ❓ QCM
+
+**1. Qu'est-ce qu'un risque particulier ?**
+
+A. Une intervention simple.
+
+B. Une situation présentant des dangers spécifiques nécessitant souvent des moyens adaptés.
+
+C. Une mission administrative.
+
+---
+
+**2. Le risque chimique peut concerner :**
+
+A. Des produits industriels.
+
+B. Des véhicules uniquement.
+
+C. Des arbres.
+
+---
+
+**3. Le risque biologique concerne notamment :**
+
+A. Des agents biologiques.
+
+B. Les incendies.
+
+C. Les accidents de la route.
+
+---
+
+**4. Les interventions radiologiques sont-elles réalisées par des équipes spécialement formées ?**
+
+A. Oui.
+
+B. Non.
+
+---
+
+**5. Le risque électrique peut provoquer :**
+
+A. Une électrocution.
+
+B. Une inondation.
+
+C. Une panne mécanique.
+
+---
+
+**6. Les risques technologiques concernent souvent :**
+
+A. Les sites industriels.
+
+B. Les écoles.
+
+C. Les terrains de sport.
+
+---
+
+**7. Tous les risques particuliers nécessitent-ils les mêmes équipements ?**
+
+A. Oui.
+
+B. Non.
+
+---
+
+**8. Les sapeurs-pompiers travaillent-ils seuls lors des risques majeurs ?**
+
+A. Oui.
+
+B. Non.
+
+---
+
+**9. Quelle est la priorité lors d'une intervention ?**
+
+A. La sécurité.
+
+B. La vitesse.
+
+C. Le matériel.
+
+---
+
+**10. Les procédures liées aux risques particuliers s'apprennent-elles uniquement sur Discord ?**
+
+A. Oui.
+
+B. Non, elles sont enseignées lors des formations officielles.

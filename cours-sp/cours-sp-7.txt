@@ -1,0 +1,366 @@
+# 🚒 COURS N°7 — Les Incendies
+
+---
+
+# 🎯 Objectifs du cours
+
+À la fin de ce cours, tu seras capable de :
+
+* Comprendre comment un incendie se déclare.
+* Connaître les principales classes de feu.
+* Identifier les différents modes de propagation d'un incendie.
+* Comprendre les principaux risques rencontrés lors d'un feu.
+* Découvrir les moyens utilisés par les sapeurs-pompiers pour lutter contre un incendie.
+
+> **⚠️ Important :** Ce cours est destiné à expliquer les principes généraux de la lutte contre les incendies. Les techniques d'attaque, les manœuvres et les procédures opérationnelles s'apprennent uniquement lors des formations officielles.
+
+---
+
+# 1️⃣ Qu'est-ce qu'un incendie ?
+
+Un incendie est un feu qui se développe de manière non maîtrisée et qui peut mettre en danger :
+
+* les personnes ;
+* les animaux ;
+* les bâtiments ;
+* les véhicules ;
+* les forêts ;
+* l'environnement.
+
+Un incendie peut se propager très rapidement et devenir extrêmement dangereux en quelques minutes.
+
+---
+
+# 2️⃣ Les éléments nécessaires à un feu
+
+Pour qu'un feu puisse exister, trois éléments doivent être réunis :
+
+🔥 Un combustible
+
+C'est ce qui brûle.
+
+Exemples :
+
+* bois ;
+* papier ;
+* carton ;
+* essence ;
+* gaz ;
+* tissus ;
+* plastiques.
+
+---
+
+🔥 Un comburant
+
+Le plus souvent, il s'agit de l'oxygène présent dans l'air.
+
+Sans comburant, la combustion ne peut pas se maintenir.
+
+---
+
+🔥 Une source d'énergie
+
+Également appelée source d'ignition.
+
+Exemples :
+
+* flamme ;
+* cigarette ;
+* court-circuit ;
+* étincelle ;
+* appareil défectueux ;
+* forte chaleur.
+
+Lorsque l'un de ces trois éléments manque, le feu ne peut plus se maintenir.
+
+---
+
+# 3️⃣ Les classes de feu
+
+Les incendies sont classés selon la nature du combustible.
+
+## Classe A
+
+Feux de matériaux solides.
+
+Exemples :
+
+* bois ;
+* papier ;
+* carton ;
+* tissus.
+
+---
+
+## Classe B
+
+Feux de liquides ou solides liquéfiables.
+
+Exemples :
+
+* essence ;
+* gazole ;
+* solvants ;
+* alcool.
+
+---
+
+## Classe C
+
+Feux de gaz.
+
+Exemples :
+
+* propane ;
+* butane ;
+* gaz naturel.
+
+---
+
+## Classe D
+
+Feux de métaux.
+
+Exemples :
+
+* magnésium ;
+* sodium ;
+* aluminium en poudre.
+
+Ces incendies sont rares mais particulièrement dangereux.
+
+---
+
+## Classe F
+
+Feux liés aux huiles et graisses de cuisson.
+
+Ils concernent principalement les cuisines.
+
+---
+
+# 4️⃣ Les modes de propagation
+
+Un incendie peut se propager de plusieurs façons.
+
+## La conduction
+
+La chaleur se transmet à travers un matériau.
+
+Par exemple :
+
+une poutre métallique chauffée peut transmettre la chaleur à une autre pièce.
+
+---
+
+## La convection
+
+La chaleur est transportée par les fumées et les gaz chauds.
+
+C'est l'une des principales causes de propagation dans un bâtiment.
+
+---
+
+## Le rayonnement
+
+La chaleur est diffusée sans contact direct.
+
+Elle peut enflammer des objets proches.
+
+---
+
+# 5️⃣ Les fumées
+
+Contrairement aux idées reçues, les flammes ne sont pas toujours le principal danger.
+
+Les fumées peuvent être :
+
+* très chaudes ;
+* toxiques ;
+* irritantes ;
+* opaques.
+
+Elles réduisent fortement la visibilité et peuvent provoquer une intoxication grave.
+
+---
+
+# 6️⃣ Les principaux risques
+
+Lors d'un incendie, les sapeurs-pompiers doivent faire face à de nombreux dangers :
+
+* explosions ;
+* effondrements ;
+* propagation rapide ;
+* fumées toxiques ;
+* chaleur intense ;
+* chute d'objets ;
+* produits dangereux.
+
+Chaque intervention nécessite une analyse permanente des risques.
+
+---
+
+# 7️⃣ Les moyens utilisés
+
+Pour lutter contre un incendie, les sapeurs-pompiers disposent de différents moyens.
+
+Par exemple :
+
+* les lances incendie ;
+* les tuyaux ;
+* les fourgons pompe-tonne ;
+* les appareils respiratoires isolants (ARI) ;
+* les échelles ;
+* les ventilateurs opérationnels.
+
+Le choix des moyens dépend toujours de la situation rencontrée.
+
+---
+
+# 8️⃣ Les comportements à adopter
+
+En cas d'incendie, il est généralement recommandé de :
+
+* alerter rapidement les secours ;
+* évacuer si cela peut être fait en sécurité ;
+* suivre les consignes des services de secours ;
+* ne jamais retourner dans un bâtiment en feu sans y être autorisé.
+
+---
+
+# 9️⃣ La prévention
+
+La meilleure façon de lutter contre les incendies reste la prévention.
+
+Quelques exemples :
+
+* entretenir les installations électriques ;
+* utiliser correctement les appareils de chauffage ;
+* installer des détecteurs de fumée lorsque la réglementation le prévoit ;
+* ne pas laisser de flammes sans surveillance.
+
+---
+
+# 🔟 Le rôle des sapeurs-pompiers
+
+Lors d'un incendie, les missions des sapeurs-pompiers ne se limitent pas à éteindre les flammes.
+
+Ils doivent également :
+
+* rechercher les victimes ;
+* assurer les sauvetages ;
+* protéger les bâtiments voisins ;
+* sécuriser les lieux ;
+* limiter les dégâts ;
+* surveiller toute reprise de feu.
+
+---
+
+# 📌 À retenir
+
+✔ Un incendie nécessite un combustible, un comburant et une source d'énergie.
+
+✔ Les incendies sont classés selon le combustible concerné.
+
+✔ Les fumées représentent un danger majeur.
+
+✔ Les sapeurs-pompiers utilisent différents véhicules et matériels selon la situation.
+
+✔ La prévention permet de réduire le risque d'incendie.
+
+✔ La sécurité des personnes reste toujours la priorité.
+
+---
+
+# ❓ QCM
+
+**1. Qu'est-ce qu'un combustible ?**
+
+A. Ce qui brûle.
+
+B. L'oxygène.
+
+C. Une lance incendie.
+
+---
+
+**2. Quel est le comburant le plus courant ?**
+
+A. L'eau.
+
+B. L'oxygène de l'air.
+
+C. Le gazole.
+
+---
+
+**3. Les feux de bois appartiennent à quelle classe ?**
+
+A. Classe A.
+
+B. Classe B.
+
+C. Classe F.
+
+---
+
+**4. Les feux d'huile de cuisson appartiennent à quelle classe ?**
+
+A. Classe C.
+
+B. Classe D.
+
+C. Classe F.
+
+---
+
+**5. Les fumées peuvent-elles être toxiques ?**
+
+A. Oui.
+
+B. Non.
+
+---
+
+**6. Quel mode de propagation correspond à la transmission de chaleur à travers un matériau ?**
+
+A. Conduction.
+
+B. Convection.
+
+C. Rayonnement.
+
+---
+
+**7. Les sapeurs-pompiers utilisent-ils des ARI lors de certains incendies ?**
+
+A. Oui.
+
+B. Non.
+
+---
+
+**8. Quelle est la priorité absolue lors d'un incendie ?**
+
+A. Sauver les personnes et assurer la sécurité.
+
+B. Sauver le mobilier.
+
+C. Sauver les véhicules.
+
+---
+
+**9. La prévention permet-elle de réduire le risque d'incendie ?**
+
+A. Oui.
+
+B. Non.
+
+---
+
+**10. Ce cours enseigne-t-il les techniques opérationnelles de lutte contre les incendies ?**
+
+A. Oui.
+
+B. Non, celles-ci sont enseignées lors des formations officielles.
